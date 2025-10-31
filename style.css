@@ -1,0 +1,43 @@
+/* 1 */
+p{
+   color: red;
+}
+/* 2 */
+p,div{
+    border: 1px solid;
+}
+/* 3 */
+div#myDiv > p.mainClass{
+   border: 3px solid aqua;
+   margin-top: 30px;
+} 
+/* 4 */
+div p{
+    color: crimson
+}
+/* 5 */
+input[type="text"].myClass{
+    border: 2px solid;
+}
+/* 6 */
+div + span{
+    color: brown;
+}
+/* 7 */
+p.myClass{
+    color: rgb(153, 115, 69);
+    font-size: 20px;
+} 
+/* 8 */
+div#myDiv2{
+    border: 2px solid;
+}
+/* merge picture */
+.box {
+    width: 600px;
+  height: 700px;
+  margin: 20px auto;
+  background-image: url("render.jpg"), url("upload.png");
+  background-size: cover;
+  background-blend-mode:multiply ;
+}
